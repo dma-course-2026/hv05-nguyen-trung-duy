@@ -20,4 +20,4 @@ VALUES
 - Q1: 4 dòng
 - Q2: 6 dòng
 - Q3: 2 dòng
-- Xuất hiện áo 2 lần ở Q1 do ở bảng stock_receipt có 2 lần nhập sản phẩm là áo với product_id = 1
+- Xuất hiện áo 2 lần ở Q1 do ở bảng stock_receipt có 2 lần nhập sản phẩm là áo với product_id = 1.
